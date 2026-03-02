@@ -1,0 +1,30 @@
+{
+  "name": "ngodinhbao-2280600197-baitapngay2-3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ngodinhbao4/NgoDinhBao-2280600197-BaiTapNgay2-3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ngodinhbao4/NgoDinhBao-2280600197-BaiTapNgay2-3/issues"
+  },
+  "homepage": "https://github.com/ngodinhbao4/NgoDinhBao-2280600197-BaiTapNgay2-3#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
